@@ -1,0 +1,162 @@
+/* --- V2 Product Card Styles --- */
+
+.product-card-v2 {
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+  width: 280px; /* A bit wider */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+  position: relative;
+}
+
+.product-card-v2:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.product-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-image-container {
+  position: relative;
+  overflow: hidden;
+  height: 350px;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.product-card-v2:hover .product-image {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.product-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 10px 0;
+  height: 40px; /* Give it a fixed height to align cards */
+  overflow: hidden;
+}
+
+.price-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.price.sale {
+  color: #e74c3c; /* Red color for sale price */
+}
+
+.price.original {
+  text-decoration: line-through;
+  color: #95a5a6;
+  font-size: 0.9rem;
+}
+
+/* --- Banners --- */
+.sale-banner,
+.stock-banner {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #000;
+  color: #fff;
+  padding: 10px 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 20px;
+  transform: rotate(-15deg);
+  transform-origin: top left;
+}
+.stock-banner.out-of-stock {
+  background-color: #e74c3c;
+  transform: none;
+  border-radius: 5px;
+  left: auto;
+  right: 10px;
+}
+
+/* --- Quick View Overlay --- */
+.quick-view-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.quick-view-overlay.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.size-selector {
+  display: flex;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 8px;
+  border-radius: 8px;
+}
+.size-box,
+.size-box-more {
+  background-color: #fff;
+  color: #333;
+  border: 1px solid #ccc;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: 4px;
+}
+
+.quick-view-button {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  width: 80%;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+}
+
+.quick-view-button:hover {
+  background-color: #555;
+}

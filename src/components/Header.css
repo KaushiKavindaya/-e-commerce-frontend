@@ -1,0 +1,162 @@
+/* Main Header Bar Styling */
+.site-header-uptown {
+  background-color: #000;
+  color: #fff;
+  padding: 10px 25px;
+  margin: 20px auto; /* Centers the bar and gives space from top */
+  width: 95%;
+  max-width: 1500px;
+  border-radius: 50px; /* Creates the pill shape */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  position: sticky; /* Make it stick to the top on scroll */
+  top: 20px;
+  z-index: 1000;
+  transition: top 0.3s;
+}
+
+.header-container-uptown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; /* Needed for absolute positioning of the logo */
+}
+
+/* Left Navigation */
+.nav-left ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-left ul li {
+  position: relative; /* Needed for mega menu positioning */
+}
+
+.nav-left a,
+.nav-left span {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* Center Logo */
+.logo-center {
+  position: absolute; /* Takes logo out of flex flow */
+  left: 50%;
+  transform: translateX(-50%); /* Perfectly centers the logo */
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.logo-center a {
+  color: #fff;
+  text-decoration: none;
+}
+/* You may need a crown icon here later */
+
+/* Right Icons */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icon-wrapper {
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.icon-wrapper:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Mega Menu Styling */
+/* Replace the old .mega-menu block with this one */
+.mega-menu {
+  position: absolute;
+  top: 150%;
+  left: -50px;
+  background-color: #111;
+  color: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  gap: 30px;
+  width: 750px; /* INCREASED THE WIDTH */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  opacity: 1;
+  visibility: visible;
+  transition: top 0.3s ease, opacity 0.3s ease;
+}
+
+/* Find the .mega-menu-links a selector and add white-space */
+.mega-menu-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.2s;
+  white-space: nowrap; /* ADD THIS LINE - PREVENTS TEXT FROM WRAPPING */
+}
+
+.mega-menu-image {
+  flex-basis: 30%;
+}
+.mega-menu-image img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.mega-menu-links {
+  flex: 1;
+}
+
+.mega-menu-links h3 {
+  margin-top: 0;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #444;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Replace the old block with this new one */
+.mega-menu-links .links-columns {
+  display: flex;
+  flex-direction: column; /* This is the key change to stack vertically */
+  flex-wrap: wrap; /* Allows items to wrap into new columns if needed */
+  max-height: 150px; /* Set a height to force the wrapping */
+  gap: 0 40px; /* 0px gap vertically, 40px horizontally */
+}
+
+.mega-menu-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mega-menu-links li {
+  margin-bottom: 12px;
+}
+
+.mega-menu-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.mega-menu-links a:hover {
+  color: #fff;
+}

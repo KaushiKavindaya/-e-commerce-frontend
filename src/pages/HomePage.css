@@ -1,0 +1,130 @@
+/* --- Hero Section Styles (Keep these) --- */
+.hero-section {
+  height: 70vh;
+  background-image: url("https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=2070&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  margin-bottom: -10vh; /* << KEY: This makes the next section overlap */
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 8px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin: 0 0 10px 0;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.hero-button {
+  padding: 12px 30px;
+  font-size: 1rem;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+  background-color: #2980b9;
+}
+
+/* --- NEW Categories Section Styles --- */
+.categories-section {
+  background-color: #000;
+  padding: 20vh 40px 60px 40px; /* Top padding pushes content below hero banner */
+  position: relative;
+  z-index: 2; /* Sits on top of the hero's bottom edge */
+}
+
+.categories-grid {
+  display: grid;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 25px;
+  /* Define the grid structure */
+  grid-template-areas:
+    "women       men"
+    "find-fit    accessories";
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  grid-template-rows: 600px 400px; /* Define row heights */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .categories-grid {
+    grid-template-areas:
+      "women"
+      "men"
+      "find-fit"
+      "accessories";
+    grid-template-columns: 1fr; /* Single column */
+    grid-template-rows: auto; /* Let rows size automatically */
+  }
+
+  .hero-section {
+    margin-bottom: 0;
+  }
+
+  .categories-section {
+    padding-top: 60px;
+  }
+}
+/* --- ADD THESE NEW STYLES TO THE END OF HomePage.css --- */
+
+.product-showcase-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #2c3e50;
+}
+
+.product-carousel {
+  display: flex;
+  overflow-x: auto; /* This creates the horizontal scroll */
+  gap: 20px;
+  padding: 20px 0; /* Add some padding to see the shadow */
+
+  /* Hide scrollbar for a cleaner look */
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.product-carousel::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Opera */
+}
+
+/* Style for the second showcase section */
+.trending-section {
+  background-color: #f4f6f8; /* A slightly different background color */
+  padding: 60px 0; /* Full-width background */
+}
+.trending-section .product-carousel {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}

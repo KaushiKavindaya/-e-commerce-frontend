@@ -1,0 +1,49 @@
+.category-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  display: block;
+  text-decoration: none;
+  color: white;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.category-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.category-card:hover .category-image {
+  transform: scale(1.05);
+}
+
+.category-title {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* Styling for the multi-word "FIND YOUR FIT" effect */
+.category-title span {
+  display: block;
+}
+
+/* Specific styles for different grid areas */
+.category-card.women {
+  grid-area: women;
+}
+.category-card.men {
+  grid-area: men;
+}
+.category-card.find-fit {
+  grid-area: find-fit;
+}
+.category-card.accessories {
+  grid-area: accessories;
+}

@@ -1,0 +1,150 @@
+.shop-page {
+  background-color: #fff;
+}
+
+.shop-header-banner {
+  height: 40vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("https://images.unsplash.com/photo-1523381294911-8d3cead13475?q=80&w=2070&auto=format&fit=crop");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+.shop-header-banner h1 {
+  font-size: 4rem;
+  margin: 0;
+}
+.shop-header-banner p {
+  font-size: 1rem;
+}
+
+.shop-container {
+  display: flex;
+  gap: 30px;
+  max-width: 1500px;
+  margin: 40px auto;
+  padding: 0 40px;
+}
+
+/* Sidebar Styling */
+.shop-sidebar {
+  flex: 0 0 250px; /* Sidebar width, don't grow or shrink */
+}
+
+.filter-widget {
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  border-radius: 8px;
+}
+.widget-title {
+  font-size: 1.2rem;
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.category-list li {
+  padding: 10px 0;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.category-list li:hover {
+  color: #3498db;
+}
+.category-list li.active {
+  color: #3498db;
+  font-weight: 600;
+}
+
+/* Main Content Styling */
+.shop-main-content {
+  flex: 1; /* Take up remaining space */
+}
+.shop-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+.sort-dropdown {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.product-grid-shop {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .shop-container {
+    flex-direction: column;
+  }
+  .shop-sidebar {
+    flex-basis: auto; /* Allow sidebar to take full width */
+  }
+}
+/* Add this at the end of ShopPage.css */
+.category-list li a {
+  text-decoration: none;
+  color: inherit;
+  display: block; /* Make the whole area clickable */
+}
+/* --- ADD THIS TO THE END OF ShopPage.css --- */
+
+.filter-widget {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.widget-title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  cursor: pointer;
+  border-bottom: 1px solid #e0e0e0;
+}
+.filter-widget:last-child .widget-title-bar {
+  border-bottom: none;
+}
+.widget-title {
+  font-size: 1.1rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.chevron-icon {
+  transition: transform 0.3s ease;
+}
+.chevron-icon.open {
+  transform: rotate(180deg);
+}
+.widget-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, padding 0.3s ease;
+  padding: 0 20px;
+}
+.widget-content.open {
+  max-height: 500px; /* Allow space for content to show */
+  padding: 15px 20px;
+}
+.placeholder-text {
+  color: #999;
+  font-style: italic;
+}
